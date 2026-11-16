@@ -1,6 +1,6 @@
 <img width="390" height="240" alt="download (3)" src="https://github.com/user-attachments/assets/658d7a32-ca58-4809-bafe-a1a91711360a" />
 
--I’m barely active anymor e so u could say I’ve quit it hink if I am on #friends
+- I’m barely active anymor e so u could say I’ve quit it hink if I am on #friends
 
 
 - hellu im davhie or dom call me wahtever i DONT care. i am system
