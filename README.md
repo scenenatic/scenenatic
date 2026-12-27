@@ -2,7 +2,7 @@
 
  $\small\color{#800000}{\textsf{i am evil devil bryson!!!}}$
 
-ㅤ[s-ata](https://haminations.atabook.org/)ㅤㅤㅤㅤ ㅤ ㅤ<img width="20" height="20" alt="tumblr-db4a5a80cfdf620e1e79705337debe77-5c89aea4-75" src="https://github.com/user-attachments/assets/082c829c-ffd3-4703-a510-2b9e61b449f7" /> ⠀ ⠀[strawpage soon](https://haminations.atabook.org/)
+ㅤ[s-ata](https://haminations.atabook.org/)ㅤㅤㅤㅤ<img width="20" height="20" alt="tumblr-db4a5a80cfdf620e1e79705337debe77-5c89aea4-75" src="https://github.com/user-attachments/assets/082c829c-ffd3-4703-a510-2b9e61b449f7" /> ⠀ ⠀[strawpage soon](https://haminations.atabook.org/)
 
 <p align="center">
 <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31ul63egidbagvs63vnzvkha7q64&redirect=true">
