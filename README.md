@@ -2,7 +2,7 @@
 
  $\small\color{#800000}{\textsf{i am evil devil bryson!!!}}$
 
-                                        {s-ata}[https://atabook.org/control/url?gb=61141]
+{s-ata}[https://atabook.org/control/url?gb=61141]
 
 <p align="center">
 <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31ul63egidbagvs63vnzvkha7q64&redirect=true">
