@@ -2,7 +2,7 @@
 
  $\small\color{#800000}{\textsf{i am evil devil bryson!!!}}$
 
-ㅤ ㅤㅤㅤㅤ ㅤㅤ⠀[s-ata](https://haminations.atabook.org/)ㅤㅤㅤㅤ ㅤ ㅤㅤ ⠀ ⠀ ㅤㅤ ⠀[strawpage soon](https://haminations.atabook.org/)
+ㅤ ㅤㅤㅤㅤ⠀[s-ata](https://haminations.atabook.org/)ㅤㅤㅤㅤ ㅤ ㅤㅤ ⠀ ⠀ ㅤㅤ ⠀[strawpage soon](https://haminations.atabook.org/)
 
 <p align="center">
 <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31ul63egidbagvs63vnzvkha7q64&redirect=true">
