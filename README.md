@@ -7,7 +7,8 @@
  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ul63egidbagvs63vnzvkha7q64&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=000000&bar_color_cover=true">
  </a>
 </p>
-   
+   <img width="720" height="477" alt="Untitled143_20261228213603" src="https://github.com/user-attachments/assets/d5455d32-b51c-44ce-b208-94688ba04815" />
+
 <details>
  <summary>$\small\color{#800000}{\textsf{BYI}}$</summary 
 
