@@ -12,4 +12,4 @@
  <summary>$\small\color{#800000}{\textsf{BYI}}$</summary 
 
    $\small\color{#800000}{\textsf{diagnosed depression , did , undiagnosed schizophrenia. i have attachment issues and trouble conversating // matching energy or just interacting with people in general. }}$
-    $\small\color{#800000}{\textsf{general. i am anti-social and social depending on my alters! still i am friendly and u shouldnt fear interacting with me ^_^ i enc u do!! i love making new friends <3 }}$
+    $\small\color{#800000}{\textsf{general. i am anti-social and social depending on my alters! }}$
