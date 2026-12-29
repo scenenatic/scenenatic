@@ -10,7 +10,6 @@
    
 <details>
  <summary>BYI</summary 
-<img width="720" height="875" alt="image" src="https://github.com/user-attachments/assets/d9d9dee0-1c20-42a8-8fb4-a1027eae8fc5" />
 
    $\small\color{#800000}{\textsf{diagnosed depression , did , undiagnosed schizophrenia. i have attachment issues and trouble conversating // matching energy or just interacting with people in general. }}$
     $\small\color{#800000}{\textsf{general }}$
